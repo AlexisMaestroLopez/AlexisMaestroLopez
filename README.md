@@ -15,18 +15,9 @@
     🎓 <strong>Next step:</strong> Software & Cloud Engineering opportunities for <strong>2027</strong>.
   </p>
 
-  <p align="center">
-    <a href="https://www.linkedin.com/in/TU-USUARIO-LINKEDIN">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:TU-EMAIL@ejemplo.com">
-      <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-
 </div>
 
----
+<br/>
 
 <h3 align="center">🛠️ Technical Stack</h3>
 
@@ -47,9 +38,11 @@
 
 </div>
 
----
+<br/>
 
 <h3 align="center">🏆 Featured Projects</h3>
+
+<div align="center">
 
 ### 📊 Real-Time Hardware Telemetry Platform *(Bachelor's Thesis)*
 **Full-Stack Monitoring & Reactive Dashboard | In Development**
@@ -98,11 +91,43 @@ Low-level systems implementations exploring process management, synchronization,
 
 `C` `Linux` `POSIX` `Multithreading` `System Calls`
 
+</div>
+
 ---
 
 <h3 align="center">📈 GitHub Overview</h3>
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AlexisMaestroLopez&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9" alt="GitHub Stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexisMaestroLopez&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AlexisMaestroLopez&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=c9d1d9&cache_seconds=86400" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexisMaestroLopez&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=c9d1d9&langs_count=6&cache_seconds=86400" alt="Top Languages" />
+</div>
+
+---
+
+<h3 align="center">🤝 Let's Connect!</h3>
+
+<div align="center">
+
+📬 **Open to collaboration and software & cloud engineering graduate opportunities for 2027**
+
+I'm particularly interested in roles involving **cloud infrastructure**, **backend development**, **DevOps & IaC**, **systems programming**, or **distributed systems**.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/alexis-maestro-lópez">
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:alexis.maestrolopez@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Reach_Out-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/AlexisMaestroLopez">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=100&section=footer" width="100%"/>
+
+**☁️ Cloud Engineer Intern | 🏅 Google Cloud Digital Leader | 🎓 Graduate Opportunities 2027 | 🌍 Madrid, Spain**
+
 </div>
